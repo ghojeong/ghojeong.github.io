@@ -22,8 +22,8 @@ about_title: 소개
 about_profile_image: images/profile.jpeg
 about_content: | # this will include new lines to allow paragraphs
   맡은 제품에 강한 책임감을 가지고 파고드는 개발자 고정완입니다. <br>
-  빗썸 AI 서비스 <strong>테크리드로 23명의 팀원을 리딩</strong>하여 2026년 9월 빗썸 AI를 출시했습니다. <br>
-  드림포라의 테크리드로 서비스를 바닥부터 만들며 200만 사용자, MAU 16만을 달성했습니다. <br>
+  빗썸 AI 서비스에서 <strong>23명의 팀원을 리딩</strong>하여 2026년 9월 빗썸 AI를 출시했습니다. <br>
+  드림포라의 개발자로 서비스를 바닥부터 만들며 200만 사용자, MAU 16만을 달성했습니다. <br>
   4년간 ATDD Cycle을 실천했습니다. 커버리지 보다는 요구사항을 정확히 검증하는 테스트를 추구합니다. <br>
 
   5년간 끊임없이 개발 스터디를 했으며, 동작원리를 깊게 파고드는 공부를 좋아합니다. <br>
@@ -39,7 +39,7 @@ content:
     layout: list
     content:
       - title: Bithumb
-        sub_title: AI 서비스 테크리드
+        sub_title: AI 서비스 개발자
         caption: 2025.09.01 -
         description: |
           - 23명의 팀을 이끌어 [**빗썸 AI 서비스**](https://feed.bithumb.com/notice/1654673) 출시, <mark>주문전환율 15%</mark> 달성
@@ -55,7 +55,7 @@ content:
           - Prisma 인터페이스와 호환되도록 DynamoDB 쿼리빌더와 DAO 구현
 
       - title: Dreamfora
-        sub_title: 백엔드 테크리드
+        sub_title: 백엔드 개발자
         caption: 2021.08.25 - 2025.03.25
         description: |
           - IDC에서 AWS 클라우드로 인프라 전환 후 장애빈도 99% 감소
@@ -108,7 +108,7 @@ content:
           고객이 투자 정보에 쉽게 접근하도록 돕는 빗썸 AI 서비스 개발 및 출시
 
           **팀 구성 및 역할**<br>
-          - 테크리드로 기술 설계와 검수 담당, 23명의 팀원과 협업
+          - 개발자로 기술 설계와 검수 담당, 23명의 팀원과 협업
           - 백엔드 핵심 대고객 로직을 직접 구현하고 업무 배분 및 결과 검수
           - 미국 Surf AI 기술팀과 영어로 요구사항·일정·비용 조율
 
